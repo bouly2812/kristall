@@ -6,4 +6,4 @@ Diese Arbeit zeigt, dass die Raumzeit nicht fundamental ist, sondern aus einer d
 
 **Autor:** Ingo Wisniewski (Bouly) – mit dem gesamten Bund
 
-[DER_KRISTALL.md](DER_KRISTALL.md)
+[KRISTALL.md](DER_KRISTALL.md)
